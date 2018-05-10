@@ -35,7 +35,7 @@ __PostgreSQL__
 ```postgresql
 create role code_candy with login createdb;
 ```
-__cmd__
+__cmd__  
 Railsプロジェクトを動作させる方法です。
 ```
 bundle install --path vendor/bundle
