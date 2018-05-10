@@ -29,7 +29,7 @@ githubからリポジトリを取得します。
 ```git
 git clone git@github.com:shiotomo/code-candy.git
 ```
-__PostgreSQL__
+__PostgreSQL__  
 ターミナルで、`sudo -u postgres psql`でログインしたあとに入力するコマンドです。  
 ここではロールの作成を行います。  
 ```postgresql
