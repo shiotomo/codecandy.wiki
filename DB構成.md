@@ -1,7 +1,4 @@
-# DB構成
-
 # Model
-
 ## Answer
 |項目      |カラム名  |型    |説明                   |例       |補足                     |
 |----------|-------|------|----------------------|---------|------------------------|
@@ -22,3 +19,12 @@
 |ユーザID  |user_id   |integer |ユーザID |1  |必須   |
 |提出コード |code   |text  |提出されたコード  |puts "Hello World"  |   |
 |言語      |language   |stirng  |実行する言語  |Ruby  |   |
+
+## user_id
+|項目      |カラム名  |型    |説明                   |例       |補足                     |
+|----------|-------|------|----------------------|---------|------------------------|
+|provider  |provider |string |登録に利用したSNS   |Twitter      |   |
+|SNSのユーザID |uid   |string |SNSのユーザID |1  |   |
+|ユーザネーム |user_name   |stirng  |ユーザの名前  |hoge  |   |
+|アカウント名 |screen_name |stirng  |アカウント名、スクリーンネーム名  |null1234  |   |
+|画像        |image_url   |string  |SNSで使っているプロフィール画像   |https://~ |   |
