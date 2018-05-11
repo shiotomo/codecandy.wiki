@@ -15,7 +15,4 @@ local all all trust #この行を追加
 sudo systemctl restart postgresql
 ```
 
-__Q.`rbenv install ~`ができない__  
-A.
-
 
