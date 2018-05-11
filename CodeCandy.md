@@ -52,4 +52,5 @@ docker run ubuntu
 docker commit [ID] codecandy/compile
 docker build -t codecandy/compile .
 ```
-[ID]は`docker run`したコンテナのIDを入力します。  
+[ID]は`docker run`したコンテナのIDを入力します。
+IDは`docker images`で確認することができます。  
