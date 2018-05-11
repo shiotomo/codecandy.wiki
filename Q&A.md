@@ -1,4 +1,4 @@
-__Q.`create role ~ `が出来ない__  
+__Q.`sudo -u postgres psql`が出来ない__  
 A. PostgreSQLの設定を変更してください。
 環境構築マニュアル通りにPostgreSQLを導入した場合は以下の位置のconfファイルを変更します。
 ```
