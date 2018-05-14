@@ -35,14 +35,6 @@ __PostgreSQL__
 ```postgresql
 create role code_candy with login createdb;
 ```
-__cmd__  
-Railsプロジェクトを動作させる方法です。
-```
-bundle install --path vendor/bundle
-bundle exec rails db:create
-bundle exec rails db:migrate
-bundle exec rails s -b=0.0.0.0
-```
 __Docker__  
 Dockerは提出されたコードを実行するコンテナを作成するために利用します。  
 ubuntuイメージを使います。  
@@ -54,3 +46,12 @@ docker build -t codecandy/compile .
 ```
 [ID]は`docker run`したコンテナのIDを入力します。
 IDは`docker images`で確認することができます。  
+
+__cmd__  
+Railsプロジェクトを動作させる方法です。
+```
+bundle install --path vendor/bundle
+bundle exec rails db:create
+bundle exec rails db:migrate
+bundle exec rails s -b=0.0.0.0
+```
