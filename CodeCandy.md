@@ -5,7 +5,7 @@
 
 # 使用ツール
 大まかな使用ツールについて明記していきます。
-- Ruby v2.5.0
+- Ruby v2.5.1
 - Rails v5.1.4
 - jQuery
 - Bootstrap3
@@ -13,7 +13,7 @@
 
 # 実行環境(推奨)
 - ubuntu16.04
-  - Ruby v2.5.0
+  - Ruby v2.5.1
     - Rails v5.1.4
     - bundler
   - node v8.10.0
@@ -37,10 +37,10 @@ create role code_candy with login createdb;
 ```
 __Docker__  
 Dockerは提出されたコードを実行するコンテナを作成するために利用します。  
-ubuntuイメージを使います。  
+openjdk:10のイメージを使います。  
 ```Docker
-docker pull ubuntu
-docker run ubuntu
+docker pull openjdk:10
+docker run openjdk:10
 docker commit [ID] codecandy/compile
 docker build -t codecandy/compile .
 ```
