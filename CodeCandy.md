@@ -37,10 +37,10 @@ create role code_candy with login createdb;
 ```
 __Docker__  
 Dockerは提出されたコードを実行するコンテナを作成するために利用します。  
-openjdk:10のイメージを使います。  
+swiftのイメージを使います。  
 ```Docker
-docker pull openjdk:10
-docker run openjdk:10
+docker pull swift
+docker run swift
 docker commit [ID] codecandy/compile
 docker build -t codecandy/compile .
 ```
