@@ -47,6 +47,14 @@ docker build -t codecandy/compile .
 [ID]は`docker run`したコンテナのIDを入力します。
 IDは`docker ps -a`で確認することができます。  
 
+__環境変数__  
+環境変数は.envファイルを作成し、その中に記述してあげます。
+プロジェクトのルートに.envファイルを作成し、以下の内容を記述してあげます。
+```
+TWITTER_CONSUMER_KEY    = CONSUMER KEYをここに記述
+TWITTER_CONSUMER_SECRET = CONSUMER SECRETをここに記述
+```
+
 __cmd__  
 Railsプロジェクトを動作させる方法です。
 ```
