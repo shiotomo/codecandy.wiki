@@ -37,23 +37,16 @@ create role code_candy with login createdb;
 ```
 __Docker__  
 Dockerは提出されたコードを実行するコンテナを作成するために利用します。  
-swiftのイメージを使います。  
+docker-composeを利用してコンテナを管理しています。  
+以下のコマンドを入力するだけで実行環境が構築できます。
 ```Docker
-docker pull swift
-docker run swift
-docker commit [ID] codecandy/compile
-docker build -t codecandy/compile .
+docker-compose build
 ```
-[ID]は`docker run`したコンテナのIDを入力します。
-IDは`docker ps -a`で確認することができます。  
 
 __環境変数__  
 環境変数は.envファイルを作成し、その中に記述してあげます。
 プロジェクトのルートに.envファイルを作成し、以下の内容を記述してあげます。
-```
-TWITTER_CONSUMER_KEY    = CONSUMER KEYをここに記述
-TWITTER_CONSUMER_SECRET = CONSUMER SECRETをここに記述
-```
+.env_sampleを見本に作成してください。
 
 __cmd__  
 Railsプロジェクトを動作させる方法です。
