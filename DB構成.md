@@ -38,6 +38,7 @@ Answerテーブルを複数持つことになります。(Answerテーブルとh
 |ユーザネーム |user_name   |stirng  |ユーザの名前  |hoge  |   |
 |アカウント名 |screen_name |stirng  |アカウント名、スクリーンネーム名  |null1234  |   |
 |画像        |image_url   |string  |SNSで使っているプロフィール画像   |https://~ |   |
+|管理者権限        |is_admin   |boolean  |管理者権限を管理するカラム   |false |デフォルトはfalse, 必須   |
 
 ## Category
 カテゴリーを保持しておくテーブルです。
@@ -47,10 +48,19 @@ Answerテーブルを複数持つことになります。(Answerテーブルとh
 |タイトル   |title  |string  |カテゴリーのタイトル   |初心者問題       |必須   |
 
 ## CategoryItem
-CategoryモデルとQuestionモデルの中間テーブル  
-多対多の関係を実現するために存在
+CategoryモデルとQuestionモデルの中間テーブルです。  
+多対多の関係を実現するために存在します。
 
 |項目      |カラム名  |型    |説明                   |例       |補足                     |
 |----------|-------|------|----------------------|---------|------------------------|
 |カテゴリーID   |category_id  |references  |カテゴリーのIDを保持   |1       |必須   |
 |問題ID   |question_id  |references  |問題のIDを保持   |1       |必須   |
+
+## Code
+実行されたコードを保存するためのテーブルです。
+
+|項目      |カラム名  |型    |説明                   |例       |補足                     |
+|----------|-------|------|----------------------|---------|------------------------|
+|ユーザID  |user_id   |integer |ユーザID |1  |必須   |
+|提出コード |code   |text  |提出されたコード  |puts "Hello World"  |   |
+|言語      |language   |stirng  |実行する言語  |Ruby  |   |
