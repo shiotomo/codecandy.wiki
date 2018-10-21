@@ -14,11 +14,10 @@
 # 実行環境(推奨)
 - ubuntu16.04
   - Ruby v2.5.1
-    - Rails v5.1.4
-    - bundler
+  - Rails v5.1.4
   - node v8.10.0
   - docker
-
+  - docker-compose
 
 # 動作方法
 ubuntu16.04で動かすことを推奨していますが、
