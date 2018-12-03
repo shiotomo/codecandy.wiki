@@ -14,5 +14,9 @@ local all all trust #この行を追加
 ```
 sudo systemctl restart postgresql
 ```
-
+__Q.指定されたdockerイメージが作成が出来ない__  
+A. cloneしてきたプロジェクト名を`code-candy`から`codecandy`に変更してください。  
+```bash
+mv code-candy codecandy
+``` 
 
