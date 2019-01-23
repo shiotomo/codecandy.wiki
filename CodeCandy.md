@@ -27,7 +27,7 @@ centosやfedoraでも動作すると思います。
 __git__  
 githubからリポジトリを取得します。  
 ```git
-git clone git@github.com:shiotomo/code-candy.git
+git clone git@github.com:shiotomo/codecandy.git
 ```
 __PostgreSQL__  
 ターミナルで、`sudo -u postgres psql`でログインしたあとに入力するコマンドです。  
