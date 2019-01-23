@@ -7,13 +7,14 @@
 大まかな使用ツールについて明記していきます。
 - Ruby v2.5.1
 - Rails v5.1.4
-- jQuery
+- TypeScript
 - Bootstrap3
 - Docker
+- DockerCompose
 
 # 実行環境(推奨)
 - ubuntu16.04
-  - Ruby v2.5.1
+  - Ruby v2.6.0
   - Rails v5.1.4
   - node v8.10.0
   - docker
@@ -53,5 +54,6 @@ Railsプロジェクトを動作させる方法です。
 bundle install --path vendor/bundle
 bundle exec rails db:create
 bundle exec rails db:migrate
-bundle exec rails s -b=0.0.0.0
+yarn install
+bundle exec foreman start
 ```
