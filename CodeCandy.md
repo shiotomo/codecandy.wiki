@@ -5,7 +5,7 @@
 
 # 使用ツール
 大まかな使用ツールについて明記していきます。
-- Ruby v2.5.1
+- Ruby v2.6.0
 - Rails v5.1.4
 - TypeScript
 - Bootstrap3
