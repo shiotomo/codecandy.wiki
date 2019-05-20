@@ -39,6 +39,7 @@ Answerテーブルを複数持つことになります。(Answerテーブルとh
 |アカウント名 |screen_name |stirng  |アカウント名、スクリーンネーム名  |null1234  |   |
 |画像        |image_url   |string  |SNSで使っているプロフィール画像   |https://~ |   |
 |管理者権限        |is_admin   |boolean  |管理者権限を管理するカラム   |false |デフォルトはfalse, 必須   |
+|API Token        |api_token   |string  |C3 APIを使うのに必要なtoken   |abcdef1233 |   |
 
 ## Category
 カテゴリーを保持しておくテーブルです。
